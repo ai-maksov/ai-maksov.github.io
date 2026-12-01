@@ -1,0 +1,17 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { withBase } from '@lib/url';
+---
+
+<BaseLayout title="404 — Страница не найдена">
+  <section class="mx-auto max-w-xl px-4 py-24 text-center">
+    <p class="font-mono text-5xl font-bold text-sky-500">404</p>
+    <h1 class="mt-4 text-2xl font-bold text-slate-900 dark:text-white">Страница не найдена</h1>
+    <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+      Возможно, ссылка устарела или страница была перемещена.
+    </p>
+    <a href={withBase('/')} class="mt-6 inline-flex rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-sky-500">
+      На главную
+    </a>
+  </section>
+</BaseLayout>
