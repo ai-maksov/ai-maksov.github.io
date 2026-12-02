@@ -1,24 +1,24 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import { withBase } from '@lib/url';
 
 export async function getStaticPaths() {
   const cases = await getCollection('cases');
   return cases.map((entry) => ({
-    params: { slug: entry.slug },
+    params: { slug: entry.id },
     props: { entry },
   }));
 }
 
 const { entry } = Astro.props;
-const { Content } = await entry.render();
+const { Content } = await render(entry);
 ---
 
-<BaseLayout title={`${entry.data.title} — Кейс`} description={entry.data.summary}>
+<BaseLayout title={`${entry.data.title} — Проект`} description={entry.data.summary}>
   <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6 lg:px-8">
     <a href={withBase('/#cases')} class="inline-flex items-center gap-1 text-sm font-medium text-sky-600 hover:text-sky-500 dark:text-sky-400">
-      ← Назад к кейсам
+      ← Назад к проектам
     </a>
 
     <div class="mt-6">
@@ -29,7 +29,7 @@ const { Content } = await entry.render();
         {entry.data.title}
       </h1>
       <p class="mt-3 text-base text-slate-600 dark:text-slate-300">{entry.data.summary}</p>
-      <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Клиент: {entry.data.clientType}</p>
+      <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Заказчик: {entry.data.clientType}</p>
 
       <div class="mt-4 flex flex-wrap gap-2">
         {entry.data.stack.map((tech) => (

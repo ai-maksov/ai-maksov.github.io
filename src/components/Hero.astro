@@ -30,16 +30,16 @@ import { siteConfig } from '@data/site';
             Написать в Telegram ({siteConfig.telegramHandle})
           </a>
           <a
-            href="#cases"
+            href="#services"
             class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
           >
-            Смотреть проекты
+            Смотреть услуги
           </a>
         </div>
 
         <div class="mt-10 border-t border-slate-200 pt-6 dark:border-slate-800">
           <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-            Основной AI-стек
+            Инструменты и стек
           </p>
           <div class="mt-3 flex flex-wrap gap-2">
             {siteConfig.techStack.map((tech) => (
@@ -59,19 +59,19 @@ import { siteConfig } from '@data/site';
               <span class="h-3 w-3 rounded-full bg-amber-400/80"></span>
               <span class="h-3 w-3 rounded-full bg-emerald-400/80"></span>
             </div>
-            <span class="font-mono text-xs text-slate-400">ai_engineer.config.ts</span>
+            <span class="font-mono text-xs text-slate-400">freelance_ai.ts</span>
           </div>
-          <pre class="mt-4 overflow-x-auto font-mono text-xs leading-6 text-slate-200"><code>{`export const engineer = {
+          <pre class="mt-4 overflow-x-auto font-mono text-xs leading-6 text-slate-200"><code>{`export const profile = {
   name: "Овчинников Максим",
-  role: "AI-инженер",
+  role: "AI-инженер (фриланс)",
   telegram: "@maksov4",
-  focus: [
-    "ИИ-агенты и автоматизация CRM",
-    "Корпоративный RAG по базам знаний",
-    "Локальные LLM в контуре 152-ФЗ",
-    "Речевая аналитика (GigaAM / Whisper)"
+  services: [
+    "Telegram-боты с ИИ",
+    "ИИ-поиск по документам (RAG)",
+    "Парсинг и AI-скрипты для таблиц",
+    "Интеграция LLM API и Whisper"
   ],
-  mode: "Пилот (PoC) -> Продакшен"
+  delivery: "2–7 дней"
 };`}</code></pre>
           <div class="mt-4 rounded-xl bg-slate-800/70 p-3.5 text-xs text-slate-300">
             {siteConfig.legalNote}

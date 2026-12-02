@@ -1,23 +1,27 @@
 {
   "name": "astro-it-freelancer",
   "type": "module",
-  "version": "1.0.0",
-  "description": "Сайт-портфолио на Astro для ИТ-фрилансера",
+  "version": "2.0.0",
+  "description": "Сайт-портфолио AI-инженера Максима Овчинникова на Astro 7",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro check && astro build",
+    "build:timings": "astro build --timings",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.2.1",
-    "@astrojs/tailwind": "^5.1.2",
-    "astro": "^4.16.18",
-    "tailwindcss": "^3.4.17"
+    "@astrojs/sitemap": "^3.7.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^7.4.13",
+    "tailwindcss": "^4.1.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.4",
-    "typescript": "^5.6.3"
+    "@astrojs/check": "^0.9.6",
+    "typescript": "^5.8.0"
   }
 }
